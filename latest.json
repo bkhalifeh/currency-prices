@@ -1,16 +1,16 @@
 {
   "source": "https://t.me/s/derham_ir",
-  "post": "derham_ir/17472",
-  "post_url": "https://t.me/derham_ir/17472",
-  "datetime": "2026-12-08T16:30:34+00:00",
-  "time_label": "20:00",
-  "fetched_at": "2026-12-08T17:30:41Z",
+  "post": "derham_ir/17473",
+  "post_url": "https://t.me/derham_ir/17473",
+  "datetime": "2026-12-08T17:30:34+00:00",
+  "time_label": "21:00",
+  "fetched_at": "2026-12-08T18:00:56Z",
   "prices": {
-    "aed": 79800,
-    "eur": 318600,
-    "usd": 293100,
-    "gbp": 377400,
-    "cny": 44000,
+    "aed": 79860,
+    "eur": 318800,
+    "usd": 293300,
+    "gbp": 377800,
+    "cny": 44040,
     "try": 5830
   }
 }
